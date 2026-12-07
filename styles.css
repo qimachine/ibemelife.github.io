@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-padding-top: 6rem; /* keeps headings clear of the navbar */
+}
+
 body {
     font-family: 'Trebuchet MS', 'Lucida Sans', Arial, sans-serif;
     color: #f5f5dc;
@@ -323,6 +327,52 @@ body {
     text-decoration: underline;
 }
 
+.about a, .content-page a {
+    color: #8fbc8f;
+    font-weight: bold;
+}
+
+.about ul {
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+    padding-left: 1.5rem;
+    color: #d4d4d4;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.content-page h3 {
+    max-width: 900px;
+    margin: 2rem auto 1rem;
+    font-size: 1.5rem;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem 1rem;
+    padding: 0.5rem;
+    background-color: #0a0f0a;
+    border-bottom: 1px solid #2d5a2d;
+}
+
+.navbar a {
+    padding: 0.5rem;
+    color: #8fbc8f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover,
+.navbar a[aria-current="page"] {
+    color: #f5f5dc;
+    text-decoration: underline;
+}
+
 /* Footer */
 footer {
     background-color: #0a0f0a;
@@ -356,6 +406,10 @@ footer {
 }
 
 @media (max-width: 480px) {
+    .navbar {
+        font-size: 0.9rem;
+    }
+
     .hero h1 {
         font-size: 2rem;
     }
