@@ -54,6 +54,32 @@
             <h3>Mini Session + 20-Minute Phone Call: $69</h3>
             <p>These are distance sessions where I work the energy with an issue of your choice, write up a one-page overview with your homework, and we arrange a 20-minute phone call for questions or further information. These are reserved at the beginning of the month and completed by the end of the month. You are contacted after your mini session is complete to arrange the phone call.</p>
 
+            <div id="events">
+
+              <h3>Upcoming Events</h3>
+              <p>The Bands of Power &amp; Protection, hosted at WRAE (Windham Raymond Adult Education). Register through the links below.</p>
+              <div class="event-list">
+                  <a class="event" data-date="2027-01-16" href="https://campscui.active.com/orgs/MAEAWindhamRaymondAdultEducation?season=3785239&session=73580439" target="_blank" rel="noopener">
+                      <strong>Saturday, January 16, 2027</strong>
+                      <span>The Bands of Power &amp; Protection</span>
+                      <span>9:30 AM – 12:30 PM · $55</span>
+                      <span class="tile-link">Register →</span>
+                  </a>
+                  <a class="event" data-date="2027-02-10" href="https://campscui.active.com/orgs/MAEAWindhamRaymondAdultEducation?season=3785239&session=73582631" target="_blank" rel="noopener">
+                      <strong>Wednesday, February 10, 2027</strong>
+                      <span>The Bands of Power &amp; Protection</span>
+                      <span>5:00 PM – 8:00 PM · $55</span>
+                      <span class="tile-link">Register →</span>
+                  </a>
+                  <a class="event" data-date="2027-03-13" href="https://campscui.active.com/orgs/MAEAWindhamRaymondAdultEducation?season=3785239&session=73576436" target="_blank" rel="noopener">
+                      <strong>Saturday, March 13, 2027</strong>
+                      <span>The Bands of Power &amp; Protection</span>
+                      <span>9:30 AM – 12:30 PM · $55</span>
+                      <span class="tile-link">Register →</span>
+                  </a>
+              </div>
+            </div>
+
             <div class="back-link">
                 <a href="index.html">← Back to Home</a>
             </div>
@@ -90,5 +116,25 @@
             <p>&copy; 2026 I BE ME. All rights reserved.</p>
         </div>
     </footer>
+
+    <script>
+        (function () {
+            var today = new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD, visitor's local date
+            var events = document.querySelectorAll('.event[data-date]');
+            var remaining = 0;
+
+            events.forEach(function (event) {
+                if (event.dataset.date < today) {
+                    event.hidden = true;
+                } else {
+                    remaining++;
+                }
+            });
+
+            if (remaining === 0) {
+                document.getElementById('events').hidden = true;
+            }
+        })();
+    </script>
 </body>
 </html>

@@ -367,6 +367,44 @@ body {
     font-weight: bold;
 }
 
+.event-list {
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+}
+
+.event {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 1.5rem;
+    background-color: #1a3a1a;
+    border: 1px solid #2d5a2d;
+    border-radius: 8px;
+    color: #d4d4d4;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.event:hover {
+    transform: translateY(-5px);
+}
+
+.event strong {
+    color: #f5f5dc;
+}
+
+.event .tile-link {
+    padding: 0;
+    margin-top: auto;
+}
+
+.event[hidden] {
+    display: none;
+}
+
 .navbar a:hover,
 .navbar a[aria-current="page"] {
     color: #f5f5dc;
